@@ -47,20 +47,4 @@
     "linkText": "Buka Lampiran ↗",
     "placeholder": false
   },
-  {
-    "id": "repo-portofolio-web",
-    "category": "teknis",
-    "icon": "◈",
-    "period": "2026",
-    "badge": "",
-    "title": "Arsitektur Portofolio Statis & JSON",
-    "summary": "Implementasi portofolio modular dengan pemisahan data projects.json, filter kategori, modal ber-focus trap, dan draf kontak cepat.",
-    "detail": "Dikembangkan dengan HTML, CSS, dan JavaScript murni tanpa backend berbayar. Menyediakan fallback otomatis untuk mode file://, tema terang/gelap, print CSS, serta validasi tautan aman.",
-    "tags": ["HTML/CSS/JS", "JSON", "Aksesibilitas", "GitHub Pages"],
-    "label": "DOKUMENTASI WEB",
-    "buttonText": "Lihat Detail ↗",
-    "link": "https://github.com/herdianbm-id/portofolio-herdian",
-    "linkText": "Buka Repositori ↗",
-    "placeholder": false
-  }
 ]
